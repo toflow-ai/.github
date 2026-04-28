@@ -4,7 +4,7 @@
 
 Build prospect lists, enrich contacts, and launch multichannel sequences across email, LinkedIn, and WhatsApp — all through a conversational AI interface. Your CRM stays in sync. Your reps stay in flow.
 
-[**App**](https://app.toflow.ai) · [**Website**](https://toflow.ai) · [**API Docs**](https://api.toflow.ai/docs) · [**MCP Server**](https://github.com/toflow-ai/toflow-mcp) · [support@toflow.ai](mailto:support@toflow.ai)
+[**App**](https://app.toflow.ai?utm_source=github&utm_medium=org_profile&utm_campaign=github-org) · [**Website**](https://toflow.ai?utm_source=github&utm_medium=org_profile&utm_campaign=github-org) · [**MCP Server**](https://github.com/toflow-ai/toflow-mcp) · [support@toflow.ai](mailto:support@toflow.ai)
 
 ---
 
@@ -42,30 +42,6 @@ Works with Claude, Cursor, Windsurf, and any MCP-compatible client. Authenticati
 
 ---
 
-## API
-
-REST API powering the toflow.ai platform — same API the web app uses.
-
-```
-Base URL:   https://api.toflow.ai
-Auth:       Bearer token
-Docs:       https://api.toflow.ai/docs
-```
-
----
-
-## Tech Stack
-
-| Layer | Stack |
-|---|---|
-| Backend | FastAPI · PostgreSQL · Celery · Redis |
-| Frontend | Next.js 15 · React 19 · TailwindCSS |
-| AI | LangChain · LangGraph · FastMCP |
-| Infrastructure | AWS EKS · RDS · S3 · ECR · Terraform |
-| Extension | React · Vite · Chrome MV3 |
-
----
-
 ## Repositories
 
 | Repo | Description |
@@ -78,8 +54,8 @@ Docs:       https://api.toflow.ai/docs
 
 | | |
 |---|---|
-| **Product** | [app.toflow.ai](https://app.toflow.ai) |
 | **MCP endpoint** | `https://mcp.toflow.ai/mcp` |
 | **OAuth discovery** | `https://mcp.toflow.ai/.well-known/oauth-authorization-server` |
-| **Sign up** | [app.toflow.ai/signup](https://app.toflow.ai/signup) |
+| **Sign up** | [app.toflow.ai/signup](https://app.toflow.ai/signup?utm_source=github&utm_medium=org_profile&utm_campaign=github-org) |
 | **Support** | [support@toflow.ai](mailto:support@toflow.ai) |
+| **Website** | [toflow.ai](https://toflow.ai?utm_source=github&utm_medium=org_profile&utm_campaign=github-org) |
